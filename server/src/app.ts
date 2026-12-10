@@ -7,6 +7,7 @@ app.use(express.urlencoded({ extended: true }));
 
 app.get("/health", (_: Request, res: Response) => {
   res.json({
+    vikas: true,
     status: true,
     message: "healthy",
     uptime: process.uptime(),
